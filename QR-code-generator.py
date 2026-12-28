@@ -29,14 +29,14 @@ icon = PhotoImage(file='lilqr.png')
 window.iconphoto(True, icon)
 window.config(bg="black")
 
-label = Label(window, text="QR Code Generator",font=('Arial', 20, 'bold'), fg="white", bg="black", relief=RAISED, bd=10, padx=15)
+label = Label(window, text="QR Code Generator V1.3",font=('Arial', 24, 'bold'), fg="white", bg="black", relief=RAISED, bd=10, padx=15)
 label.pack()
 
-label1 = Label(window, text="Enter an URL: ", fg="white", bg="black", font=('Arial', 14))
-label1.place(x=50, y=65)
+label1 = Label(window, text="Enter an URL: ", fg="white", bg="black", font=('Arial', 20))
+label1.place(x=150, y=80)
 
 entry = Entry()
-entry.place(x=200, y=65)
+entry.place(x=350, y=90)
 entry.config(fg="white", bg="black")
 
 button = Button(window,text='Create QR code', font=('Arial', 25, 'bold'), fg="white", bg="gray")
